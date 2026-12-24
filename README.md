@@ -4,7 +4,7 @@
 
 Hi, I'm Yevhenii, an AI Automation Engineer from Dnipro, Ukraine. I build AI agents, automations and small Mac apps that I use every day.
 
-**[See my work](https://lucianforseti.vercel.app)** · [Résumé](https://lucianforseti.vercel.app/cv) · [Telegram](https://t.me/lucianforseti) · [LinkedIn](https://www.linkedin.com/in/eugene-zubov-b97068174/)
+**[See my work](https://lucianforseti.vercel.app)** · [Résumé](https://lucianforseti.vercel.app/cv) · [Telegram](https://t.me/lucianforseti) · [LinkedIn](https://www.linkedin.com/in/yevhenii-zubov-b97068174/)
 
 ## Apps
 
